@@ -1,0 +1,11 @@
+/Users/pol/arq/Lainco.Reconciliations/Lainco.Reconciliations/bin/Debug/net8.0/Lainco.Reconciliations.deps.json
+/Users/pol/arq/Lainco.Reconciliations/Lainco.Reconciliations/bin/Debug/net8.0/Lainco.Reconciliations.dll
+/Users/pol/arq/Lainco.Reconciliations/Lainco.Reconciliations/bin/Debug/net8.0/Lainco.Reconciliations.pdb
+/Users/pol/arq/Lainco.Reconciliations/Lainco.Reconciliations/obj/Debug/net8.0/Lainco.Reconciliations.GeneratedMSBuildEditorConfig.editorconfig
+/Users/pol/arq/Lainco.Reconciliations/Lainco.Reconciliations/obj/Debug/net8.0/Lainco.Reconciliations.AssemblyInfoInputs.cache
+/Users/pol/arq/Lainco.Reconciliations/Lainco.Reconciliations/obj/Debug/net8.0/Lainco.Reconciliations.AssemblyInfo.cs
+/Users/pol/arq/Lainco.Reconciliations/Lainco.Reconciliations/obj/Debug/net8.0/Lainco.Reconciliations.csproj.CoreCompileInputs.cache
+/Users/pol/arq/Lainco.Reconciliations/Lainco.Reconciliations/obj/Debug/net8.0/Lainco.Reconciliations.dll
+/Users/pol/arq/Lainco.Reconciliations/Lainco.Reconciliations/obj/Debug/net8.0/refint/Lainco.Reconciliations.dll
+/Users/pol/arq/Lainco.Reconciliations/Lainco.Reconciliations/obj/Debug/net8.0/Lainco.Reconciliations.pdb
+/Users/pol/arq/Lainco.Reconciliations/Lainco.Reconciliations/obj/Debug/net8.0/ref/Lainco.Reconciliations.dll
